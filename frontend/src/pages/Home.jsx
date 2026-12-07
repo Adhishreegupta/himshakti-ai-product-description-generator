@@ -411,7 +411,7 @@ className="
 w-40
 h-40
 object-cover
-flex-shrink-0
+shrink-0
 bg-gray-100
 dark:bg-gray-800
 "

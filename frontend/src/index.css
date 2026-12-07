@@ -1,6 +1,8 @@
-@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
 
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
 html,
 body,
 #root {
@@ -10,9 +12,10 @@ body,
 }
 
 body {
-  font-family: "Poppins", sans-serif;
+ 
   background: #ffffff;
   color: #111827;
+  transition: background 0.3s ease;
 }
 
 html.dark body {

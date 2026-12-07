@@ -24,3 +24,18 @@ dist-ssr
 *.sw?
 .env
 .venv
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+backend/venv/
+**/__pycache__/
+*.pyc

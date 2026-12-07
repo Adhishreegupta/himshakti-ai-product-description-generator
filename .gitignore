@@ -20,3 +20,6 @@ Thumbs.db
 
 # Python uploads (optional)
 uploads/
+backend/venv/
+**/__pycache__/
+*.pyc

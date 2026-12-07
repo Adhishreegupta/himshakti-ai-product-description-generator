@@ -29,7 +29,7 @@ function Hero() {
   animate={{ opacity: 5, y: 3 }}
   transition={{ duration: 0.8 }}
   className="text-3xl sm:text-5xl lg:text-7xl font-bold text-white leading-tight mt-4"
-  style={{ fontFamily: "Poppins" }}
+  style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
 >
   From Product to Purchase.
 </motion.h1>
@@ -45,7 +45,7 @@ function Hero() {
   leading-8
   sm:leading-9
   max-w-3xl"
-  style={{ fontFamily: "Poppins" }}
+  style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
 >
   Give every product a voice that informs, engages, and inspires customers to buy.
 </motion.p>

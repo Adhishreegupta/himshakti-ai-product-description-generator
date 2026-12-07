@@ -15,19 +15,14 @@ const [userName, setUserName] = useState("");
 
   // Theme
   useEffect(() => {
+  document.documentElement.classList.toggle("dark", dark);
+  document.documentElement.setAttribute(
+    "data-theme",
+    dark ? "dark" : "light"
+  );
 
-    if (dark) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
-
-    localStorage.setItem(
-      "theme",
-      dark ? "dark" : "light"
-    );
-
-  }, [dark]);
+  localStorage.setItem("theme", dark ? "dark" : "light");
+}, [dark]);
 
   // Check login whenever route changes
   useEffect(() => {
@@ -122,20 +117,15 @@ Hi, {userName}
             </div>
 
             <button
-              onClick={() => setDark(!dark)}
-              className="
-              bg-green-600
-              hover:bg-green-700
-              text-white
-              px-4
-              py-2
-              rounded-lg
-              duration-300
-              "
-            >
-              {dark ? "☀ Light" : "🌙 Dark"}
-            </button>
-
+  onClick={() => setDark(!dark)}
+  className={`px-4 py-2 rounded-lg transition-colors duration-300 ${
+    dark
+      ? "bg-yellow-400 hover:bg-yellow-500 text-black"
+      : "bg-green-600 hover:bg-green-700 text-white"
+  }`}
+>
+  {dark ? "☀ Light" : "🌙 Dark"}
+</button>
           </div>
 
         </div>

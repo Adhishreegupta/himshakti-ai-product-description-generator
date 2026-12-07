@@ -2,79 +2,198 @@
 
 ## Description
 
-An AI-powered web application that generates SEO-friendly e-commerce product descriptions for food products using AI.
+HimShakti AI Product Description Generator is an AI-powered full-stack web application that helps generate SEO-friendly and engaging product descriptions for food products. Users can register, log in securely, upload product details (including images), and generate professional product descriptions using Google's Gemini AI.
 
-## Tech Stack
+---
 
-### Frontend
+# Live Deployment
 
-* React
-  
+## Frontend (Vercel)
 
-### Backend
+https://himshakti-ai-product-description-ge.vercel.app
 
-* Express.js
+## Backend (Render)
 
-### Database
+https://himshakti-backend-j6uf.onrender.com
 
-* Mongo DB
+---
 
-### AI Integration
+# Tech Stack
 
-* Google Gemini API
+## Frontend
 
-### Deployment
+- React.js
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Axios
+- Framer Motion
 
-* Vercel
-* Render
+## Backend
 
-## Setup
+- FastAPI
+- Python
+- JWT Authentication
+- Passlib (Password Hashing)
+- SlowAPI (Rate Limiting)
 
-Setup — coming soon.
+## Database
 
-## Database Choice
+- MongoDB Atlas
+- PyMongo
 
-This project uses MongoDB Atlas as the cloud database.
+## AI Integration
 
-Reasons:
+- Google Gemini API
+
+## Deployment
+
+- Vercel (Frontend)
+- Render (Backend)
+
+---
+
+# Features
+
+- User Registration
+- Secure Login using JWT Authentication
+- AI Product Description Generation
+- Product Image Upload
+- CRUD Operations for Products
+- Search Products
+- Protected Dashboard
+- Responsive User Interface
+
+---
+
+# Database Choice
+
+This project uses **MongoDB Atlas** as the cloud database.
+
+### Reasons
+
 - NoSQL document database
 - Easy integration with FastAPI using PyMongo
-- Flexible schema for product information
-- Free cloud hosting through MongoDB Atlas
+- Flexible schema for storing product information
+- Cloud-hosted and scalable
+- Free tier available for development
 
-## Database Schema
+---
 
-Product
+# Database Schema
 
-- id (Integer)
-- name (String)
-- ingredients (String)
-- weight (String)
-- features (String)
-- tone (String)
+## Product Collection
 
+| Field | Type |
+|--------|------|
+| id | Integer |
+| name | String |
+| ingredients | String |
+| weight | String |
+| features | String |
+| tone | String |
+| description | String |
+| price | Float |
+| image | String |
 
-## Set up the Database
+---
 
-1. Create a MongoDB Atlas account.
-2. Create a cluster.
-3. Create a database user.
-4. Add your IP address to Network Access.
-5. Copy the connection string.
-6. Create a `.env` file:
+## User Collection
 
-MONGO_URI=your_mongodb_connection_string
+| Field | Type |
+|--------|------|
+| name | String |
+| email | String |
+| password | String (Hashed) |
 
-7. Install dependencies:
+---
 
+# Setup Instructions
+
+## Clone the Repository
+
+```bash
+git clone <your-github-repository-url>
+cd HimShakti-AI-Product-Description-Generator
+```
+
+## Backend Setup
+
+```bash
+cd backend
 pip install -r requirements.txt
+```
 
-8. Start the backend:
+Create a `.env` file inside the backend directory.
 
+```env
+MONGO_URI=your_mongodb_connection_string
+SECRET_KEY=your_secret_key
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Run the backend:
+
+```bash
 uvicorn app.main:app --reload
+```
 
-## Database Schema
+---
+
+## Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+# API Features
+
+- User Registration
+- User Login
+- JWT Authentication
+- Product CRUD APIs
+- AI Description Generation
+- Image Upload
+- Product Search
+
+---
+
+# Known Limitations (Free Tier)
+
+- The backend is deployed on **Render Free Tier**.
+- Render automatically puts the backend service to sleep after approximately **15 minutes of inactivity**.
+- The first request after inactivity may take **30–60 seconds** while the backend wakes up.
+- Once the service is active, the application functions normally.
+
+---
+
+# Database Schema Diagram
 
 The following diagram represents the MongoDB database schema used in the project.
 
 ![Database Schema](images/schema_diagram.png)
+
+---
+
+# Deployment
+
+## Frontend
+
+Hosted on **Vercel**
+
+https://himshakti-ai-product-description-ge.vercel.app
+
+## Backend
+
+Hosted on **Render**
+
+https://himshakti-backend-j6uf.onrender.com
+
+## Database
+
+Hosted on **MongoDB Atlas**
+
